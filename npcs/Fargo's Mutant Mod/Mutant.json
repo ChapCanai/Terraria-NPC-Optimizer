@@ -1,0 +1,14 @@
+{
+    "npc_priority": [
+        ["Abominationn"],
+        ["Deviantt"],
+        "Others",
+        ["LumberJack"]
+    ],
+    "biome_priority": [
+        ["Sibling", "Sky"],
+        ["Forest"],
+        "Others",
+        ["Hallow"]
+    ]
+}

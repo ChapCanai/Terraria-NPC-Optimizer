@@ -7,7 +7,7 @@
         ["Tax Collector"]
     ],
     "biome_priority": [
-        ["Hallow"],
+        ["Hallow", "Confection"],
         "Others",
         ["Underground"]
     ]

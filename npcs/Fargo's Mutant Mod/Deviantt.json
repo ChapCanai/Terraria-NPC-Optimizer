@@ -1,0 +1,16 @@
+{
+    "npc_priority": [
+        ["Mutant"],
+        ["Abominationn"],
+        "Others",
+        ["Zoologist"],
+        ["Angler"]
+    ],
+    "biome_priority": [
+        ["Sibling", "Sky"],
+        ["Jungle"],
+        "Others",
+        ["Snow"],
+        ["Desert"]
+    ]
+}

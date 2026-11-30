@@ -1,0 +1,14 @@
+{
+    "npc_priority": [
+        ["Mutant"],
+        ["Deviantt"],
+        "Others",
+        ["Nurse"]
+    ],
+    "biome_priority": [
+        ["Sibling", "Sky"],
+        ["Ocean"],
+        "Others",
+        ["Dungeon"]
+    ]
+}

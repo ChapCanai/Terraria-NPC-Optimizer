@@ -1,0 +1,14 @@
+{
+    "npc_priority": [
+        ["Dryad", "Witch Doctor", "Abyss Diver", "Calamity Miner"],
+        ["Angler"],
+        "Others",
+        ["Truffle"]
+    ],
+    "biome_priority": [
+        ["Glowing Mushrooms", "Hallow"],
+        ["Forest", "Underground", "Ocean"],
+        "Others",
+        ["Desert", "Snow"]
+    ]
+}

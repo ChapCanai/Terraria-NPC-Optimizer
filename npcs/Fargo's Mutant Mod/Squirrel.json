@@ -1,0 +1,11 @@
+{
+    "npc_priority": [
+        ["LumberJack"],
+        "Others"
+    ],
+    "biome_priority": [
+        ["Forest"],
+        "Others",
+        ["Underground"]
+    ]
+}

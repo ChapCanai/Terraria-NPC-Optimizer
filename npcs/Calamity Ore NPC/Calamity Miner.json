@@ -1,0 +1,14 @@
+{
+    "npc_priority": [
+        ["Dryad", "Abyss Diver", "Glitch"],
+        ["Guide"],
+        "Others",
+        ["Clothier"]
+    ],
+    "biome_priority": [
+        ["Glowing Mushrooms", "Underground"],
+        ["Forest", "Jungle"],
+        "Others",
+        ["Desert", "Snow"]
+    ]
+}

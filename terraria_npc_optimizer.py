@@ -258,10 +258,21 @@ def optimize():
 
     # Constraint 2: Distribute NPCs as evenly as possible.
     total_npcs = len(npcs)
+
+    sibling_npcs = [
+        npc for npc in ["Mutant", "Deviantt", "Abominationn"]
+        if npc in npcs
+    ]
+
+    normal_pylons = [
+        pylon for pylon in pylons
+        if pylon != "Sibling Pylon"
+    ]
+    
     total_pylons = len(pylons)
 
-    min_residents = total_npcs // total_pylons
-    max_residents = -(-total_npcs // total_pylons)
+    min_residents = total_npcs // (total_pylons + 1)
+    max_residents = -(-total_npcs // (total_pylons + 1))
 
     for pylon in pylons:
 
@@ -270,8 +281,15 @@ def optimize():
             for npc in npcs
         )
 
-        model.add(residents >= min_residents)
-        model.add(residents <= max_residents)
+        if pylon == "Sibling Pylon":
+            model.add(residents == len(sibling_npcs))
+
+            for npc in sibling_npcs:
+                model.add(x[(npc, pylon)] == 1)
+
+        else:
+            model.add(residents >= min_residents)
+            model.add(residents <= max_residents)
 
     # Constraint 3: Maximize total happiness.
     objective = []
