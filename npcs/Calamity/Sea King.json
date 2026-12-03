@@ -1,0 +1,13 @@
+{
+    "npc_priority": [
+        ["Pirate", "Princess"],
+        "Others",
+        ["Demolitionist"],
+        ["Angler"]
+    ],
+    "biome_priority": [
+        ["Ocean"],
+        "Others",
+        ["Desert"]
+    ]
+}

@@ -7,7 +7,7 @@
         ["Dye Trader"]
     ],
     "biome_priority": [
-        ["Hallow"],
+        ["Hallow", "Confection"],
         "Others",
         ["Snow", "Salt Flats"]
     ]

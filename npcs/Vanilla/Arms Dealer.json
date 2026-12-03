@@ -4,7 +4,7 @@
         ["Steampunker", "Adventurer", "Princess", "Guard (Cactus)", "Villager (Desert Male)", "Villager (Desert Female)"],
         "Others",
         ["Golfer"],
-        ["Demolitionist", "Bandit", "Dealer"]
+        ["Demolitionist", "Bandit 2", "Dealer"]
     ],
     "biome_priority": [
         ["Desert", "Savanna"],

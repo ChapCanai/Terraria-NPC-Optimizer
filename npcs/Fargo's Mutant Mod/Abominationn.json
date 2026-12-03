@@ -1,7 +1,7 @@
 {
     "npc_priority": [
         ["Mutant"],
-        ["Deviantt"],
+        ["Deviantt", "Princess"],
         "Others",
         ["Nurse"]
     ],

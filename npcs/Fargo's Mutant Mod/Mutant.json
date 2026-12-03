@@ -1,7 +1,7 @@
 {
     "npc_priority": [
         ["Abominationn"],
-        ["Deviantt"],
+        ["Deviantt", "Princess"],
         "Others",
         ["LumberJack"]
     ],

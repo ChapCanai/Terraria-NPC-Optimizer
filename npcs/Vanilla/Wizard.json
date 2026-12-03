@@ -7,7 +7,7 @@
         ["Cyborg"]
     ],
     "biome_priority": [
-        ["Hallow", "Salt Flats"],
+        ["Hallow", "Confection", "Salt Flats"],
         "Others",
         ["Ocean"]
     ]

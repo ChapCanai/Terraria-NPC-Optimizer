@@ -1,0 +1,13 @@
+{
+    "npc_priority": [
+        ["Clothier", "Stylist", "Dye Trader", "Princess"],
+        "Others"
+    ],
+    "biome_priority": [
+        ["Forest"],
+        ["Ocean"],
+        "Others",
+        ["Glowing Mushrooms"],
+        ["Corruption", "Crimson"]
+    ]
+}

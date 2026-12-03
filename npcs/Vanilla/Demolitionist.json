@@ -1,7 +1,7 @@
 {
     "npc_priority": [
         ["Tavernkeep"],
-        ["Mechanic", "Enchanter", "Bandit", "Princess"],
+        ["Mechanic", "Enchanter", "Bandit 2", "Princess"],
         "Others",
         ["Goblin Tinkerer", "Arms Dealer"]
     ],

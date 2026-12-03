@@ -1,7 +1,7 @@
 {
     "npc_priority": [
         ["Dryad", "Angler", "Witch Doctor", "Calamity Miner", "Glitch"],
-        ["Pirate"],
+        ["Pirate", "Princess"],
         "Others",
         ["Truffle"]
     ],

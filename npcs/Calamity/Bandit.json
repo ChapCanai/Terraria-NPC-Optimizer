@@ -1,0 +1,12 @@
+{
+    "npc_priority": [
+        ["Goblin Tinkerer", "Princess"],
+        "Others",
+        ["Dryad"]
+    ],
+    "biome_priority": [
+        ["Desert"],
+        "Others",
+        ["Jungle"]
+    ]
+}

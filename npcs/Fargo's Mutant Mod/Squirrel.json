@@ -1,6 +1,6 @@
 {
     "npc_priority": [
-        ["LumberJack"],
+        ["LumberJack", "Princess"],
         "Others"
     ],
     "biome_priority": [

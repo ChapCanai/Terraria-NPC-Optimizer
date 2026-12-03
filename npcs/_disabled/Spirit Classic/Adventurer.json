@@ -1,7 +1,7 @@
 {
     "npc_priority": [
         ["Pirate"],
-        ["Bandit", "Princess"],
+        ["Bandit 2", "Princess"],
         "Others",
         ["Tax Collector"],
         ["Angler"]

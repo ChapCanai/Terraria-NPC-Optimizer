@@ -9,6 +9,6 @@
     "biome_priority": [
         ["Underground"],
         "Others",
-        ["Hallow"]
+        ["Hallow", "Confection"]
     ]
 }

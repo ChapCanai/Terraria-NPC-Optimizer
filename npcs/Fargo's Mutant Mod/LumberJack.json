@@ -1,0 +1,12 @@
+{
+    "npc_priority": [
+        ["Squirrel", "Princess"],
+        "Others",
+        ["Dryad"],
+        ["Demolitionist"]
+    ],
+    "biome_priority": [
+        ["Forest"],
+        "Others"
+    ]
+}
