@@ -271,8 +271,11 @@ def optimize():
     
     total_pylons = len(pylons)
 
-    min_residents = total_npcs // (total_pylons + 1)
-    max_residents = -(-total_npcs // (total_pylons + 1))
+    remaining_npcs = total_npcs - len(sibling_npcs)
+    total_normal_pylons = len(normal_pylons)
+
+    min_residents = remaining_npcs // total_normal_pylons
+    max_residents = -(-remaining_npcs // total_normal_pylons)
 
     for pylon in pylons:
 
@@ -326,12 +329,16 @@ def optimize():
 
     status = solver.solve(model)
 
-    if status not in (
-        cp_model.OPTIMAL,
-        cp_model.FEASIBLE
-    ):
+    if status == cp_model.INFEASIBLE:
+        print("No valid arrangement exists.")
 
-        print("No valid arrangement found.")
+    elif status == cp_model.UNKNOWN:
+        print("Solver timed out without finding a solution.")
+
+    elif status == cp_model.MODEL_INVALID:
+        print("Invalid optimization model.")
+
+    if status not in (cp_model.OPTIMAL, cp_model.FEASIBLE):
         return
 
     # 7. RESULTS ========================================================
