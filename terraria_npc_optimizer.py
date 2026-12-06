@@ -10,6 +10,7 @@ BASE_FOLDER = Path(__file__).parent
 
 NPC_FOLDER = BASE_FOLDER / "npcs"
 PYLON_FOLDER = BASE_FOLDER / "pylons"
+OUTPUT_FILE = BASE_FOLDER / "output.txt"
 
 MAX_OPTIMIZER_SECONDS = 120
 
@@ -77,16 +78,7 @@ def normalize_groups(priority_list):
     return groups
 
 
-def priority_score(target, priority_list):
-    """
-    Others is optional.
-
-    If Others exists:
-        Unlisted entries receive its score.
-
-    If Others is absent:
-        Unlisted entries receive 0.
-    """
+def priority_score(target, priority_list, unlisted_score=0):
 
     groups = normalize_groups(priority_list)
 
@@ -112,7 +104,7 @@ def priority_score(target, priority_list):
 
     # Unlisted target.
     if others_index is None:
-        return 0
+        return unlisted_score
 
     return 0
 
@@ -122,14 +114,37 @@ def biome_score(npc, pylon):
 
     preferences = NPCS[npc]["biome_priority"]
 
-    # Multiple biome tags are supported.
-    # Only the worst matching tag counts as deterrent
     scores = [
         priority_score(biome, preferences)
         for biome in PYLONS[pylon]["biome_tags"]
     ]
 
     return min(scores, default=0)
+
+def biome_compatible(npc, pylon):
+
+    preferences = normalize_groups(
+        NPCS[npc]["biome_priority"]
+    )
+
+    has_others = any(
+        any(name.lower() == "others" for name in group)
+        for group in preferences
+    )
+
+    allowed_biomes = {
+        name.lower()
+        for group in preferences
+        for name in group
+        if name.lower() != "others"
+    }
+
+    for biome in PYLONS[pylon]["biome_tags"]:
+
+        if biome.lower() not in allowed_biomes and not has_others:
+            return False
+
+    return True
 
 
 def relationship_score(npc_a, npc_b):
@@ -255,6 +270,14 @@ def optimize():
                 for pylon in pylons
             ) == 1
         )
+
+    # Constraint 1.1: Prevent impossible biome assignments.
+    for npc in npcs:
+
+        for pylon in pylons:
+
+            if not biome_compatible(npc, pylon):
+                model.add(x[(npc, pylon)] == 0)
 
     # Constraint 2: Distribute NPCs as evenly as possible.
     total_npcs = len(npcs)
@@ -413,4 +436,8 @@ def optimize():
 # MAIN ============================================================
 
 if __name__ == "__main__":
-    optimize()
+    import sys
+
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as file:
+        sys.stdout = file
+        optimize()
