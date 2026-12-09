@@ -6,7 +6,7 @@
         ["LumberJack"]
     ],
     "biome_priority": [
-        ["Sibling", "Sky"],
+        ["Sky"],
         ["Forest"],
         "Others",
         ["Hallow"]

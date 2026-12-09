@@ -3,48 +3,36 @@
 TERRARIA NPC OPTIMIZER
 =======================================================
 Status: FEASIBLE
-Total score: 133.0
+Total score: 184.0
 Best arrangement found within time limit.
 
 -------------------------------------------------------
 Aether Pylon
-Biomes: Aether, Underground
+Biomes: Underground
 Residents: 2
-  Dye Trader: Biome +0
-  Stylist: Biome +0
+  Enchanter: Biome +1
+  Goblin Tinkerer: Biome +1
+Biome score: 2
+Relationship score: 3
+Pylon score: 5
+Relationships:
+  Enchanter + Goblin Tinkerer: +3
+
+-------------------------------------------------------
+Underworld Pylon
+Biomes: Underground
+Residents: 2
+  Hephaestus: Biome +0
+  Martian: Biome +0
 Biome score: 0
 Relationship score: 2
 Pylon score: 2
 Relationships:
-  Dye Trader + Stylist: +2
-
--------------------------------------------------------
-Underworld Pylon
-Biomes: Hell, Underground
-Residents: 2
-  Blacksmith: Biome +0
-  Weapon Master: Biome +1
-Biome score: 1
-Relationship score: 1
-Pylon score: 2
-Relationships:
-  Blacksmith + Weapon Master: +1
+  Hephaestus + Martian: +2
 
 -------------------------------------------------------
 Astral Pylon
-Biomes: Astral Infection
-Residents: 2
-  Adventurer: Biome +0
-  Pirate: Biome +0
-Biome score: 0
-Relationship score: 3
-Pylon score: 3
-Relationships:
-  Adventurer + Pirate: +3
-
--------------------------------------------------------
-Sulphur Pylon
-Biomes: Sulphurous Sea, Forest
+Biomes: Forest
 Residents: 3
   Operator: Biome +0
   Cyborg: Biome +0
@@ -58,195 +46,207 @@ Relationships:
   Cyborg + Steampunker: +3
 
 -------------------------------------------------------
-Sunken Pylon
-Biomes: Sunken Sea, Underground, Desert
-Residents: 3
-  Miner: Biome +0
-  Demolitionist: Biome +0
-  Tavernkeep: Biome +0
-Biome score: 0
-Relationship score: 8
-Pylon score: 8
+Sulphur Pylon
+Biomes: Ocean
+Residents: 2
+  Sea King: Biome +1
+  Pirate: Biome +1
+Biome score: 2
+Relationship score: 1
+Pylon score: 3
 Relationships:
-  Miner + Demolitionist: +2
-  Miner + Tavernkeep: +2
-  Demolitionist + Tavernkeep: +4
+  Sea King + Pirate: +1
+
+-------------------------------------------------------
+Sunken Pylon
+Biomes: Underground, Desert
+Residents: 2
+  Desert Acolyte: Biome +1
+  Alchemist 2: Biome +1
+Biome score: 2
+Relationship score: 0
+Pylon score: 2
+Relationships:
+  Desert Acolyte + Alchemist 2: +0
 
 -------------------------------------------------------
 Cloud Pylon
-Biomes: Cloud, Sky, Forest
-Residents: 2
-  Enchanter: Biome +0
-  Goblin Tinkerer: Biome +0
-Biome score: 0
-Relationship score: 3
-Pylon score: 3
+Biomes: Sky, Forest
+Residents: 3
+  Housebearer: Biome +2
+  Confused Zombie: Biome +1
+  Guide: Biome +1
+Biome score: 4
+Relationship score: 4
+Pylon score: 8
 Relationships:
-  Enchanter + Goblin Tinkerer: +3
+  Housebearer + Confused Zombie: +0
+  Housebearer + Guide: +2
+  Confused Zombie + Guide: +2
 
 -------------------------------------------------------
 Coral Pylon
 Biomes: Ocean
 Residents: 3
-  Abyss Diver: Biome +2
-  Calamity Miner: Biome +0
-  Glitch: Biome +1
-Biome score: 3
-Relationship score: 12
-Pylon score: 15
+  Fisherman: Biome +2
+  Fisherman 2: Biome +1
+  Angler: Biome +1
+Biome score: 4
+Relationship score: 8
+Pylon score: 12
 Relationships:
-  Abyss Diver + Calamity Miner: +4
-  Abyss Diver + Glitch: +4
-  Calamity Miner + Glitch: +4
+  Fisherman + Fisherman 2: +2
+  Fisherman + Angler: +4
+  Fisherman 2 + Angler: +2
 
 -------------------------------------------------------
 Dungeon Pylon
 Biomes: Dungeon, Forest
 Residents: 2
-  LumberJack: Biome +0
-  Squirrel: Biome +0
-Biome score: 0
+  LumberJack: Biome +1
+  Squirrel: Biome +1
+Biome score: 2
 Relationship score: 2
-Pylon score: 2
+Pylon score: 4
 Relationships:
   LumberJack + Squirrel: +2
 
 -------------------------------------------------------
 Granite Pylon
-Biomes: Granite, Underground
-Residents: 3
-  Gambler: Biome +0
-  Enchanter 2: Biome +0
-  Wizard: Biome +0
-Biome score: 0
-Relationship score: 5
-Pylon score: 5
+Biomes: Underground
+Residents: 2
+  Cook: Biome -1
+  Santa Claus: Biome +0
+Biome score: -1
+Relationship score: 2
+Pylon score: 1
 Relationships:
-  Gambler + Enchanter 2: +0
-  Gambler + Wizard: +3
-  Enchanter 2 + Wizard: +2
+  Cook + Santa Claus: +2
 
 -------------------------------------------------------
 Grave Pylon
-Biomes: Graveyard, Forest
-Residents: 2
-  Clothier: Biome +0
-  Tax Collector: Biome +0
-Biome score: 0
-Relationship score: 1
-Pylon score: 1
-Relationships:
-  Clothier + Tax Collector: +1
-
--------------------------------------------------------
-Ice Pylon
-Biomes: Snow, Underground
-Residents: 2
-  Hephaestus: Biome +0
-  Martian: Biome +0
-Biome score: 0
-Relationship score: 2
-Pylon score: 2
-Relationships:
-  Hephaestus + Martian: +2
-
--------------------------------------------------------
-Living Mahogany Pylon
-Biomes: Living Mahogany Tree, Jungle, Underground
-Residents: 2
-  Builder: Biome +0
-  Dealer: Biome +0
-Biome score: 0
-Relationship score: 1
-Pylon score: 1
-Relationships:
-  Builder + Dealer: +1
-
--------------------------------------------------------
-Living Pylon
-Biomes: Living Tree, Forest
-Residents: 2
-  Found Girl: Biome +0
-  Princess: Biome +0
-Biome score: 0
-Relationship score: 2
-Pylon score: 2
-Relationships:
-  Found Girl + Princess: +2
-
--------------------------------------------------------
-Marble Pylon
-Biomes: Marble, Underground
-Residents: 2
-  Architect: Biome +0
-  Painter: Biome +0
-Biome score: 0
-Relationship score: 2
-Pylon score: 2
-Relationships:
-  Architect + Painter: +2
-
--------------------------------------------------------
-Sandstone Pylon
-Biomes: Desert, Underground
-Residents: 2
-  Tracker: Biome +0
-  Old Champion: Biome +0
-Biome score: 0
-Relationship score: 0
-Pylon score: 0
-Relationships:
-  Tracker + Old Champion: +0
-
--------------------------------------------------------
-Space Pylon
-Biomes: Sky, Forest
+Biomes: Forest
 Residents: 3
-  Cobbler: Biome +0
-  Golfer: Biome +0
-  Zoologist: Biome +0
-Biome score: 0
+  Cobbler: Biome +1
+  Golfer: Biome +1
+  Zoologist: Biome +1
+Biome score: 3
 Relationship score: 6
-Pylon score: 6
+Pylon score: 9
 Relationships:
   Cobbler + Golfer: +2
   Cobbler + Zoologist: +2
   Golfer + Zoologist: +2
 
 -------------------------------------------------------
-Spider Pylon
-Biomes: Spider Nest, Underground
+Ice Pylon
+Biomes: Snow, Underground
 Residents: 2
-  Hunter: Biome +0
-  Druid: Biome +0
-Biome score: 0
+  Archmage: Biome +1
+  Tracker: Biome +1
+Biome score: 2
 Relationship score: 0
-Pylon score: 0
+Pylon score: 2
 Relationships:
-  Hunter + Druid: +0
+  Archmage + Tracker: +0
+
+-------------------------------------------------------
+Living Mahogany Pylon
+Biomes: Jungle, Underground
+Residents: 2
+  Architect: Biome +2
+  Painter: Biome +1
+Biome score: 3
+Relationship score: 2
+Pylon score: 5
+Relationships:
+  Architect + Painter: +2
+
+-------------------------------------------------------
+Living Pylon
+Biomes: Forest
+Residents: 2
+  Adventurer: Biome +1
+  Bandit 2: Biome +0
+Biome score: 1
+Relationship score: 2
+Pylon score: 3
+Relationships:
+  Adventurer + Bandit 2: +2
+
+-------------------------------------------------------
+Marble Pylon
+Biomes: Underground
+Residents: 3
+  Miner: Biome +1
+  Demolitionist: Biome +1
+  Tavernkeep: Biome +0
+Biome score: 2
+Relationship score: 8
+Pylon score: 10
+Relationships:
+  Miner + Demolitionist: +2
+  Miner + Tavernkeep: +2
+  Demolitionist + Tavernkeep: +4
+
+-------------------------------------------------------
+Sandstone Pylon
+Biomes: Desert, Underground
+Residents: 2
+  Bandit: Biome +1
+  Old Champion: Biome +1
+Biome score: 2
+Relationship score: 0
+Pylon score: 2
+Relationships:
+  Bandit + Old Champion: +0
+
+-------------------------------------------------------
+Space Pylon
+Biomes: Sky, Forest
+Residents: 2
+  Enchanter 2: Biome +1
+  Spiritualist: Biome +0
+Biome score: 1
+Relationship score: 0
+Pylon score: 1
+Relationships:
+  Enchanter 2 + Spiritualist: +0
+
+-------------------------------------------------------
+Spider Pylon
+Biomes: Underground
+Residents: 2
+  Blacksmith: Biome +1
+  Weapon Master: Biome +1
+Biome score: 2
+Relationship score: 1
+Pylon score: 3
+Relationships:
+  Blacksmith + Weapon Master: +1
 
 -------------------------------------------------------
 Temple Pylon
-Biomes: Temple, Jungle, Underground
+Biomes: Jungle, Underground
 Residents: 2
-  Confused Zombie: Biome +0
-  Guide: Biome +0
-Biome score: 0
-Relationship score: 2
+  Druid: Biome +1
+  Clothier: Biome +1
+Biome score: 2
+Relationship score: 0
 Pylon score: 2
 Relationships:
-  Confused Zombie + Guide: +2
+  Druid + Clothier: +0
 
 -------------------------------------------------------
 Sibling Pylon
-Biomes: Sibling, Sky, Forest
+Biomes: Sky, Forest
 Residents: 3
-  Abominationn: Biome +0
-  Deviantt: Biome +0
-  Mutant: Biome +1
-Biome score: 1
+  Abominationn: Biome +2
+  Deviantt: Biome +2
+  Mutant: Biome +2
+Biome score: 6
 Relationship score: 9
-Pylon score: 10
+Pylon score: 15
 Relationships:
   Abominationn + Deviantt: +2
   Abominationn + Mutant: +4
@@ -254,144 +254,141 @@ Relationships:
 
 -------------------------------------------------------
 Asteroid Pylon
-Biomes: Asteroid, Sky, Forest
+Biomes: Sky, Forest
 Residents: 2
-  Bandit 2: Biome +0
-  Master Chef: Biome +0
-Biome score: 0
+  Vanity Trader: Biome +2
+  Master Chef: Biome +1
+Biome score: 3
 Relationship score: 0
-Pylon score: 0
+Pylon score: 3
 Relationships:
-  Bandit 2 + Master Chef: +0
+  Vanity Trader + Master Chef: +0
 
 -------------------------------------------------------
 Briar Pylon
 Biomes: Briar, Forest
-Residents: 2
-  Desert Acolyte: Biome +0
-  Spiritualist: Biome +0
-Biome score: 0
-Relationship score: 1
-Pylon score: 1
+Residents: 3
+  Found Girl: Biome +2
+  Princess: Biome +0
+  Tax Collector: Biome +0
+Biome score: 2
+Relationship score: 5
+Pylon score: 7
 Relationships:
-  Desert Acolyte + Spiritualist: +1
+  Found Girl + Princess: +2
+  Found Girl + Tax Collector: +2
+  Princess + Tax Collector: +1
 
 -------------------------------------------------------
 Spirit Pylon
 Biomes: Spirit, Forest
 Residents: 3
-  Fisherman: Biome +0
-  Fisherman 2: Biome +0
-  Angler: Biome +0
-Biome score: 0
-Relationship score: 8
-Pylon score: 8
-Relationships:
-  Fisherman + Fisherman 2: +2
-  Fisherman + Angler: +4
-  Fisherman 2 + Angler: +2
-
--------------------------------------------------------
-Savanna Pylon
-Biomes: Savanna, Desert
-Residents: 2
-  Arms Dealer: Biome +1
-  Nurse: Biome +0
+  Environmentalist: Biome +1
+  Dryad: Biome +0
+  Witch Doctor: Biome +0
 Biome score: 1
-Relationship score: 4
-Pylon score: 5
+Relationship score: 5
+Pylon score: 6
 Relationships:
-  Arms Dealer + Nurse: +4
+  Environmentalist + Dryad: +2
+  Environmentalist + Witch Doctor: +1
+  Dryad + Witch Doctor: +2
 
 -------------------------------------------------------
 Sky Pylon
 Biomes: Sky, Forest
 Residents: 2
-  Cook: Biome +0
-  Santa Claus: Biome +0
-Biome score: 0
+  Jeweler: Biome +2
+  Merchant: Biome +1
+Biome score: 3
 Relationship score: 2
-Pylon score: 2
-Relationships:
-  Cook + Santa Claus: +2
-
--------------------------------------------------------
-Confection Pylon
-Biomes: Confection, Forest
-Residents: 2
-  Jeweler: Biome +0
-  Merchant: Biome +0
-Biome score: 0
-Relationship score: 2
-Pylon score: 2
+Pylon score: 5
 Relationships:
   Jeweler + Merchant: +2
 
 -------------------------------------------------------
-Cavern Pylon
-Biomes: Underground
+Confection Pylon
+Biomes: Confection, Forest
 Residents: 3
-  Alchemist: Biome +2
-  Brewer: Biome +0
-  Young Brewer: Biome +0
-Biome score: 2
+  Alchemist: Biome +1
+  Brewer: Biome +2
+  Young Brewer: Biome +2
+Biome score: 5
 Relationship score: 10
-Pylon score: 12
+Pylon score: 15
 Relationships:
   Alchemist + Brewer: +3
   Alchemist + Young Brewer: +3
   Brewer + Young Brewer: +4
 
 -------------------------------------------------------
+Cavern Pylon
+Biomes: Underground
+Residents: 3
+  Abyss Diver: Biome +1
+  Calamity Miner: Biome +2
+  Glitch: Biome +1
+Biome score: 4
+Relationship score: 12
+Pylon score: 16
+Relationships:
+  Abyss Diver + Calamity Miner: +4
+  Abyss Diver + Glitch: +4
+  Calamity Miner + Glitch: +4
+
+-------------------------------------------------------
 Desert Pylon
 Biomes: Desert
 Residents: 2
-  Bandit: Biome +1
-  Alchemist 2: Biome +1
-Biome score: 2
-Relationship score: 0
-Pylon score: 2
+  Gambler: Biome +1
+  Wizard: Biome +0
+Biome score: 1
+Relationship score: 3
+Pylon score: 4
 Relationships:
-  Bandit + Alchemist 2: +0
+  Gambler + Wizard: +3
 
 -------------------------------------------------------
 Forest Pylon
 Biomes: Forest
-Residents: 2
-  Vanity Trader: Biome +2
-  Housebearer: Biome +2
-Biome score: 4
-Relationship score: 0
-Pylon score: 4
+Residents: 3
+  Hunter: Biome +0
+  Arms Dealer: Biome +0
+  Nurse: Biome +0
+Biome score: 0
+Relationship score: 6
+Pylon score: 6
 Relationships:
-  Vanity Trader + Housebearer: +0
+  Hunter + Arms Dealer: +2
+  Hunter + Nurse: +0
+  Arms Dealer + Nurse: +4
 
 -------------------------------------------------------
 Hallow Pylon
 Biomes: Hallow, Confection
-Residents: 2
-  Musician: Biome +0
+Residents: 3
+  Musician: Biome +2
+  Diverman: Biome +0
   Party Girl: Biome +1
-Biome score: 1
-Relationship score: 2
-Pylon score: 3
+Biome score: 3
+Relationship score: 4
+Pylon score: 7
 Relationships:
+  Musician + Diverman: +0
   Musician + Party Girl: +2
+  Diverman + Party Girl: +2
 
 -------------------------------------------------------
 Jungle Pylon
 Biomes: Jungle
-Residents: 3
-  Environmentalist: Biome +0
-  Dryad: Biome +1
-  Witch Doctor: Biome +1
-Biome score: 2
-Relationship score: 5
-Pylon score: 7
+Residents: 2
+  Builder: Biome +2
+  Dealer: Biome +1
+Biome score: 3
+Relationship score: 1
+Pylon score: 4
 Relationships:
-  Environmentalist + Dryad: +2
-  Environmentalist + Witch Doctor: +1
-  Dryad + Witch Doctor: +2
+  Builder + Dealer: +1
 
 -------------------------------------------------------
 Mushroom Pylon
@@ -409,13 +406,13 @@ Relationships:
 Ocean Pylon
 Biomes: Ocean
 Residents: 2
-  Sea King: Biome +1
-  Diverman: Biome +1
-Biome score: 2
-Relationship score: 0
-Pylon score: 2
+  Dye Trader: Biome +0
+  Stylist: Biome +1
+Biome score: 1
+Relationship score: 2
+Pylon score: 3
 Relationships:
-  Sea King + Diverman: +0
+  Dye Trader + Stylist: +2
 
 -------------------------------------------------------
 Snow Pylon

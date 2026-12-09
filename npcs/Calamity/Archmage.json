@@ -1,0 +1,12 @@
+{
+    "npc_priority": [
+        ["Wizard", "Princess"],
+        "Others",
+        ["Cyborg"]
+    ],
+    "biome_priority": [
+        ["Snow"],
+        "Others",
+        ["Desert"]
+    ]
+}

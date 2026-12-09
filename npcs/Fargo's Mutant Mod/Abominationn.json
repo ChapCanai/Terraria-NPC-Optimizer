@@ -6,7 +6,7 @@
         ["Nurse"]
     ],
     "biome_priority": [
-        ["Sibling", "Sky"],
+        ["Sky"],
         ["Ocean"],
         "Others",
         ["Dungeon"]

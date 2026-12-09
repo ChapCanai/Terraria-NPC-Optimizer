@@ -7,7 +7,7 @@
         ["Angler"]
     ],
     "biome_priority": [
-        ["Sibling", "Sky"],
+        ["Sky"],
         ["Jungle"],
         "Others",
         ["Snow"],

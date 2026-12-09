@@ -7,7 +7,6 @@
         ["Spiritualist"]
     ],
     "biome_priority": [
-        ["Hell"],
         ["Underground"],
         "Others",
         ["Hallow"]

@@ -118,8 +118,12 @@ def biome_score(npc, pylon):
         priority_score(biome, preferences)
         for biome in PYLONS[pylon]["biome_tags"]
     ]
+    # Any disliked biome: Use the worst score (min).
+    # Only liked or neutral biomes: Use the best score (max).
+    if any(score < 0 for score in scores):
+        return min(scores)
+    return max(scores, default=0)
 
-    return min(scores, default=0)
 
 def biome_compatible(npc, pylon):
 
