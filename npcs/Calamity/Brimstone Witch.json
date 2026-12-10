@@ -1,0 +1,12 @@
+{
+    "npc_priority": [
+        ["Clothier", "Princess"],
+        "Others",
+        ["Party Girl"]
+    ],
+    "biome_priority": [
+        ["Ocean"],
+        "Others",
+        ["Crags"]
+    ]
+}
